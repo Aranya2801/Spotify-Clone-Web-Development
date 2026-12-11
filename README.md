@@ -1,12 +1,12 @@
 # Spotify Clone: web player with audio-based recommendations
 
+**[Live demo](https://aranya2801.github.io/Spotify-Clone-Web-Development/)** · runs in the browser, nothing to install
+
 A Spotify-style music player written in plain HTML, CSS and JavaScript, with no framework and no build step. It plays a small library of acoustic covers by **Ishaan Kaushik**.
 
 It started as a UI clone. The part I find more interesting now is that it analyses the actual audio (tempo, key, energy, timbre) and uses that for **"More like this"**, **Song radio** and a **smooth shuffle** mode that orders songs so each one flows into the next. All of this works without any listening history or server.
 
-**Live demo:** https://aranya2801.github.io/Spotify-Clone-Web-Development/
-
-![Home screen](docs/screenshot-home.jpg)
+[![Home screen](docs/screenshot-home.jpg)](https://aranya2801.github.io/Spotify-Clone-Web-Development/)
 
 ## Features
 
